@@ -1,0 +1,6 @@
+{
+  "name": "Age Calculator",
+  "description": "A sleek, professional, modern app to calculate your age accurately.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
